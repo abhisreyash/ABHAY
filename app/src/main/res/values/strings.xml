@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">ASL Fast</string>
+    <string name="permission_title">On-Device Hand Tracking</string>
+    <string name="permission_body">Camera frames are processed locally on your device to detect ASL fingerspelling letters. Nothing is recorded or uploaded.</string>
+    <string name="permission_button_enable">Enable Camera</string>
+    <string name="permission_denied_hint">Camera access is required for live ASL detection. Enable it in system settings if permanently denied.</string>
+    <string name="permission_button_settings">Open Settings</string>
+    <string name="cd_flip_camera">Switch camera lens</string>
+    <string name="cd_auto_speak">Toggle automatic speech output</string>
+    <string name="cd_hand_skeleton">Live hand landmark skeleton overlay</string>
+    <string name="cd_detected_letter">Detected ASL letter</string>
+    <string name="cd_camera_permission_icon">Camera permission</string>
+    <string name="cd_built_text">Built word text</string>
+    <string name="status_ready">READY</string>
+    <string name="status_fallback">FALLBACK</string>
+    <string name="status_error">MODEL ERR</string>
+    <string name="status_no_hand">NO HAND</string>
+    <string name="status_tracking">TRACKING</string>
+    <string name="status_hand_error">NO TRACKER</string>
+    <string name="auto_speak_on">TTS ON</string>
+    <string name="auto_speak_off">TTS OFF</string>
+    <string name="badge_motion">MOTION</string>
+    <string name="badge_static">STATIC</string>
+    <string name="lock_progress">LOCK %1$d/%2$d</string>
+    <string name="hint_show_hand">Show your hand in frame</string>
+    <string name="hint_missing_tflite">Tracking live • Add asl_static.tflite &amp; labels.txt (24 lines) to assets for A–Y (J/Z motion active)</string>
+    <string name="hint_features_ready">80-float vector live</string>
+    <string name="word_builder_placeholder">Signed letters appear here</string>
+    <string name="action_space">Space</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_speak_word">Speak Word</string>
+    <string name="idle_glyph">—</string>
+</resources>

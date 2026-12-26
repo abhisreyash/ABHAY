@@ -1,0 +1,6 @@
+{
+  "name": "ASL Fast",
+  "description": "Ultra-fast, zero-lag on-device ASL alphabet detector with live hand tracking, LiteRT static classification, and J/Z motion detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
